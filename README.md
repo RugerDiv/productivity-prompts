@@ -1,19 +1,25 @@
-# Ruger Productivity Prompts
+# Productivity Prompts
 
-Focused prompts for improving task notes and proposing changes to a supplied schedule. They work from the context provided and do not claim to save changes to an application.
+Detailed prompts for revising a task note and proposing safe, schema-preserving schedule changes. Both work from supplied context and make clear what the host application must validate or save.
 
 ## Prompt catalog
 
-- [Task note editor](prompts/productivity/task-note-editor.md) revises a note while preserving its facts and commitments.
-- [Task schedule assistant](prompts/productivity/task-schedule-assistant.md) returns a proposed schedule in structured JSON.
+| Prompt | Use it for | Output |
+| --- | --- | --- |
+| [Task note editor](prompts/productivity/task-note-editor.md) | Clarifying, shortening, reorganizing, or extending a task note without changing its facts or commitments. | Revised note, or one clarification question when a safe edit would require guessing. |
+| [Task schedule assistant](prompts/productivity/task-schedule-assistant.md) | Proposing a requested add, edit, move, or removal while preserving the provided schedule schema and unrelated entries. | One JSON object containing a concise reply and either the complete updated schedule or `null`. |
 
-## Use
+## How to use
 
-Provide the current task or schedule data and the requested change. The schedule prompt preserves the supplied data shape, asks when important details are missing, and leaves persistence to the host application.
+1. Provide the task title, current note, schedule group, and exact requested edit for a note change.
+2. For schedule changes, provide the complete current schedule, its schema, identifier rules, timezone, and relevant constraints.
+3. Copy the full prompt and inspect the proposed output before accepting it in the host application.
+
+The schedule prompt does not persist data, invent identifiers, silently drop unrelated tasks, or claim that an application accepted the result. Ambiguous changes produce a clarification request instead of a guessed update.
 
 ## Related collections
 
-See the [prompt collections index](https://github.com/RugerDiv/ruger-prompts-index) for software, academic-writing, chess, and product-marketing prompts.
+See the [Prompt Collections index](https://github.com/RugerDiv/prompt-collections) for software, academic-writing, product-marketing, and chess prompts.
 
 ## License
 
