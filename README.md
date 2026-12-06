@@ -11,9 +11,31 @@ Detailed prompts for revising a task note and proposing safe, schema-preserving 
 
 ## How to use
 
-1. Provide the task title, current note, schedule group, and exact requested edit for a note change.
-2. For schedule changes, provide the complete current schedule, its schema, identifier rules, timezone, and relevant constraints.
-3. Copy the full prompt and inspect the proposed output before accepting it in the host application.
+### Clone or download
+
+Install Git, open a terminal, and run:
+
+```powershell
+git clone https://github.com/RugerDiv/productivity-prompts.git
+cd productivity-prompts
+```
+
+To update your local copy later, run this inside the `productivity-prompts` folder:
+
+```powershell
+git pull origin main
+```
+
+Without Git, open this repository on GitHub and choose **Code > Download ZIP**.
+
+### Use a prompt
+
+These are Markdown templates, not an app that edits your task manager automatically.
+
+1. Open `prompts/productivity/` and choose the task-note or schedule prompt.
+2. Copy the entire `.md` file and paste it into a new AI chat.
+3. Fill in the current note or complete schedule, exact requested change, schema, identifier rules, and timezone where applicable.
+4. Review the proposed text or JSON. Apply it in your task application only after checking that it matches your request; the prompt itself does not save anything.
 
 The schedule prompt does not persist data, invent identifiers, silently drop unrelated tasks, or claim that an application accepted the result. Ambiguous changes produce a clarification request instead of a guessed update.
 
