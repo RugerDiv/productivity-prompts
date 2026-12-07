@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" role="img" aria-labelledby="title description">
+  <title id="title">Choose and use a complete prompt</title>
+  <desc id="description">Get the repository, choose a full Markdown prompt, provide the requested context, and verify the response against reliable sources.</desc>
+  <rect width="960" height="220" rx="18" fill="#101827"/>
+  <text x="32" y="42" fill="#f3f6fb" font-family="Arial, sans-serif" font-size="22" font-weight="700">How to use a prompt</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="28" y="66" width="202" height="112" rx="12" fill="#1d2b40" stroke="#a78bfa" stroke-width="2"/>
+    <text x="46" y="101" fill="#c4b5fd" font-size="15" font-weight="700">1. GET THE REPO</text>
+    <text x="46" y="130" fill="#f3f6fb" font-size="14">Clone or download</text>
+    <text x="46" y="152" fill="#cbd5e1" font-size="13">the prompt collection</text>
+    <path d="M238 122h25m-8-8 8 8-8 8" fill="none" stroke="#94a3b8" stroke-width="2"/>
+    <rect x="272" y="66" width="202" height="112" rx="12" fill="#1d2b40" stroke="#a78bfa" stroke-width="2"/>
+    <text x="290" y="101" fill="#c4b5fd" font-size="15" font-weight="700">2. CHOOSE A PROMPT</text>
+    <text x="290" y="130" fill="#f3f6fb" font-size="14">Open the full .md</text>
+    <text x="290" y="152" fill="#cbd5e1" font-size="13">file from the catalog</text>
+    <path d="M482 122h25m-8-8 8 8-8 8" fill="none" stroke="#94a3b8" stroke-width="2"/>
+    <rect x="516" y="66" width="202" height="112" rx="12" fill="#1d2b40" stroke="#a78bfa" stroke-width="2"/>
+    <text x="534" y="101" fill="#c4b5fd" font-size="15" font-weight="700">3. ADD CONTEXT</text>
+    <text x="534" y="130" fill="#f3f6fb" font-size="14">Copy all text and</text>
+    <text x="534" y="152" fill="#cbd5e1" font-size="13">fill the requested inputs</text>
+    <path d="M726 122h25m-8-8 8 8-8 8" fill="none" stroke="#94a3b8" stroke-width="2"/>
+    <rect x="760" y="66" width="172" height="112" rx="12" fill="#1d2b40" stroke="#a78bfa" stroke-width="2"/>
+    <text x="778" y="101" fill="#c4b5fd" font-size="15" font-weight="700">4. VERIFY</text>
+    <text x="778" y="130" fill="#f3f6fb" font-size="14">Check against</text>
+    <text x="778" y="152" fill="#cbd5e1" font-size="13">trusted sources</text>
+  </g>
+</svg>
