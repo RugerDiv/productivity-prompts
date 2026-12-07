@@ -45,7 +45,7 @@ The schedule prompt does not persist data, invent identifiers, silently drop unr
 
 ## Related collections
 
-See the [Prompt Collections index](https://github.com/RugerDiv/prompt-collections) for software, academic-writing, product-marketing, and chess prompts.
+See the [Prompt Collections index](https://github.com/RugerDiv/prompt-collections) for software, academic-writing, and product-marketing prompts.
 
 ## License
 
